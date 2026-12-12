@@ -34,10 +34,10 @@ export const HOME = {
     },
     {
       id: "c2",
-      tag: "02 / The page · CINDRE, one page.html",
+      tag: "02 / The page · Power Hungry, one page.html",
       title: "So write a page.",
       text: "HTML, CSS, Web Animations, SVG, canvas or three.js. Nothing private to learn.",
-      film: "cindre",
+      film: "power-hungry",
     },
     {
       id: "c3",
